@@ -1,0 +1,30 @@
+{
+  "gru_hidden_128": {
+    "feature": "Frozen_GRU_Hidden_128",
+    "dim": 128,
+    "n_samples": 43500,
+    "slack_pct": 13.48,
+    "pooled_bal_acc_pct": 95.78,
+    "fold_mean_bal_acc_pct": 95.76,
+    "fold_sd_bal_acc_pct": 0.34,
+    "pooled_tpr_slack_pct": 96.95,
+    "pooled_tnr_taut_pct": 94.6,
+    "pooled_pearson_r": 0.9541,
+    "pooled_r2": 0.9103,
+    "pooled_rmse_m": 0.0232
+  },
+  "single_frame_15": {
+    "feature": "Instantaneous_SingleFrame_15ch",
+    "dim": 15,
+    "n_samples": 43500,
+    "slack_pct": 13.48,
+    "pooled_bal_acc_pct": 84.89,
+    "fold_mean_bal_acc_pct": 84.91,
+    "fold_sd_bal_acc_pct": 0.64,
+    "pooled_tpr_slack_pct": 86.9,
+    "pooled_tnr_taut_pct": 82.89,
+    "pooled_pearson_r": 0.826,
+    "pooled_r2": 0.6823,
+    "pooled_rmse_m": 0.0437
+  }
+}

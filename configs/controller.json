@@ -1,0 +1,29 @@
+{
+  "dt_inner_s": 0.01,
+  "dt_outer_s": 0.02,
+  "T_p_nom_s": 4.5,
+  "H_s_nom_m": 1.1,
+  "tau_fast_s": 0.05,
+  "tau_slow_s": 4.5,
+  "r0_m": 0.01,
+  "r_gate_m": 0.22,
+  "delta_max_deg": 65.0,
+  "i_max_A": 60.0,
+  "tau_cur_s": 0.001,
+  "omega_band": [
+    0.91,
+    2.77
+  ],
+  "tau_acc_s": 0.02,
+  "a_free_clip_mps2": 12.0,
+  "warn_V": 0.4,
+  "safe_V": 0.5,
+  "g_sync_min_J": 0.2,
+  "v_max_mps": 1.5,
+  "rollout_substeps": 20,
+  "rice_tau_s": 30.0,
+  "rice_band": [
+    0.7,
+    2.5
+  ]
+}

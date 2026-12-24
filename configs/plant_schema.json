@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generic two body example inputs in SI units",
+  "type": "object",
+  "required": [
+    "hydrodynamics",
+    "mooring",
+    "drive"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "_notice": {
+      "type": "string"
+    },
+    "hydrodynamics": {
+      "type": "object",
+      "required": [
+        "m_outer",
+        "m_inner",
+        "A_oo",
+        "A_ii",
+        "A_oi",
+        "K_hs_outer",
+        "K_hs_inner",
+        "D_oo",
+        "D_ii",
+        "D_oi"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "m_outer": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "m_inner": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "A_oo": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "A_ii": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "A_oi": {
+          "type": "number"
+        },
+        "K_hs_outer": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "K_hs_inner": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "D_oo": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "D_ii": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "D_oi": {
+          "type": "number"
+        }
+      }
+    },
+    "mooring": {
+      "type": "object",
+      "required": [
+        "n_lines",
+        "k_per_line",
+        "weight_per_line",
+        "L0",
+        "D0"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "n_lines": {
+          "type": "integer",
+          "exclusiveMinimum": 0
+        },
+        "k_per_line": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "weight_per_line": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "L0": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "D0": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "drive": {
+      "type": "object",
+      "required": [
+        "J_eq",
+        "b_r",
+        "mls_lead",
+        "F_pk",
+        "gear_ratio",
+        "pole_pairs",
+        "k_t",
+        "R_s",
+        "L_s",
+        "r_on",
+        "V_bat",
+        "R_bat",
+        "C_dc",
+        "i_peak",
+        "id_floor",
+        "iq_slew",
+        "m_red",
+        "hard_lower",
+        "hard_upper",
+        "voltage_margin",
+        "bus_floor"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "J_eq": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "b_r": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mls_lead": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "F_pk": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "gear_ratio": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "pole_pairs": {
+          "type": "integer",
+          "exclusiveMinimum": 0
+        },
+        "k_t": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "R_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "L_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "r_on": {
+          "type": "number",
+          "minimum": 0
+        },
+        "V_bat": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "R_bat": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "C_dc": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "i_peak": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "id_floor": {
+          "type": "number",
+          "maximum": 0
+        },
+        "iq_slew": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "m_red": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "hard_lower": {
+          "type": "number"
+        },
+        "hard_upper": {
+          "type": "number"
+        },
+        "voltage_margin": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "bus_floor": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    }
+  }
+}

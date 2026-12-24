@@ -1,0 +1,97 @@
+{
+  "episodes_per_seed": 90,
+  "episode_duration_s": 80.0,
+  "checkpoint_episodes": [
+    45,
+    60,
+    75,
+    90
+  ],
+  "replay_buffer_capacity": 80000,
+  "batch_size": 64,
+  "learning_rate": 0.0003,
+  "target_tau": 0.005,
+  "discount_gamma": 0.995,
+  "target_entropy": -1.0,
+  "smooth_l1_beta": 5.0,
+  "grad_clip_norm": 5.0,
+  "alpha_init": 0.05,
+  "alpha_bounds": [
+    0.01,
+    1.0
+  ],
+  "mlpc_warmup_steps": 3600,
+  "mlpc_warmup_ou_rho": 0.92,
+  "mlpc_warmup_ou_sigma": 0.385,
+  "mlpc_warmup_clip": 0.55,
+  "critic_pretrain_updates": 200,
+  "mlpc_update_interval": 4,
+  "dcsac_update_interval": 3,
+  "reward_E_ref_J": 100.0,
+  "reward_lambda_out": 1.5,
+  "reward_v_soft_mps": 0.65,
+  "reward_v_scale_mps": 0.1,
+  "reward_w_imp": 0.2,
+  "reward_w_slip": 4.0,
+  "reward_c_slip": 5.0,
+  "reward_w_fb": 0.1,
+  "reward_w_term": 10.0,
+  "obs_dim": 15,
+  "history_steps": 91,
+  "gru_layers": 1,
+  "hidden_dim": 128,
+  "hidden_activation": "ReLU",
+  "optimizers": [
+    "Adam",
+    "Adam",
+    "Adam"
+  ],
+  "initialization": "PyTorch default GRU and hidden linear",
+  "initial_mean_bias": 0.0,
+  "initial_log_std_mlpc": -1.35,
+  "initial_log_std_dcsac": -1.0,
+  "log_std_bounds": [
+    -5,
+    2
+  ],
+  "output_init_bounds": [
+    -0.003,
+    0.003
+  ],
+  "dcsac_warmup_steps": 1280,
+  "dcsac_warmup_clip": 0.2,
+  "termination_limits": {
+    "z_rel_m": [
+      -0.57,
+      1.18
+    ],
+    "abs_v_rel_mps": 3.0,
+    "solver_failure": true
+  },
+  "lambda_out_sweep": [
+    0.0,
+    0.3,
+    0.8,
+    1.5,
+    3.0
+  ],
+  "history_sweep": [
+    1,
+    91
+  ],
+  "gate_sweep_m": [
+    0.0,
+    0.22
+  ],
+  "mlpc_groups": 5,
+  "seeds_per_group": 3,
+  "dcsac_seeds_per_weight": 3,
+  "max_outer_steps": 360000,
+  "early_stopping": false,
+  "validation_cases": 9,
+  "validation_eta_out_pct": 5.0,
+  "action_dims": {
+    "mlpc": 2,
+    "dcsac": 1
+  }
+}

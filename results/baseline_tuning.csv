@@ -1,0 +1,9 @@
+controller,search,validation_cases,criterion_after_completion_and_zero_slips,selected
+MLPC-SAC,15 runs x 4 milestones,9,"No fallback and backflow <= 5%, penalized power",G2-S3 episode 75
+DC-SAC,5 weights x 3 runs x 4 milestones,9,"Prioritize zero fallback, weighted penalized power","weight 1.5, G1-S3 episode 60"
+Linear RC,"4 x 3 pairs, 108 runs",9,Mean then minimum power,"B 2900 N s/m, K -2800 N/m"
+IMM-MPC,"3 x 2 pairs, 54 runs and 6 test weights",9,Mean then minimum power,"Current 0.10 ohm, increment 0.06 ohm, process weight 6e6"
+Fixed MLPC,"8 x 8 points, 576 runs",9,"No fallback, mean power","40 A, -36 deg"
+GS-MaxP,"620 candidates including four Powell searches, 5580 runs",9,"No fallback, mean power",Affine gains in baselines.json
+GS-MLPC,Reuse 620 candidates,9,"No fallback and backflow <= 5%, penalized power",Same-objective gains in baselines.json
+OFD,"5 values x 5 tides x 3 waves, 75 runs",15,"At most five hard violations, mean power per tide","4400 N s/m at zero tide, otherwise 3800 N s/m"

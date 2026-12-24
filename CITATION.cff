@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying article when using these materials."
+title: "MLPC-SAC for Two Body Wave Energy Converters under Slack Taut Moorings"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Li
+    given-names: Jiawei
+  - family-names: Wu
+    given-names: Weimin
+  - family-names: Fan
+    given-names: Guodong
+  - family-names: Li
+    given-names: Huashun
+abstract: "Dual rate motion locked phase control algorithms, predictive safety screening, frozen recurrent actor checkpoints, and anonymized evaluation records accompanying the article Motion-Locked Reinforcement Learning Control for Two-Body Direct-Drive Wave Energy Converters under Slack–Taut Moorings."

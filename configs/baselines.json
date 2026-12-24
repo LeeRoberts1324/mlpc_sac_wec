@@ -1,0 +1,48 @@
+{
+  "fixed_mlpc": {
+    "amp_A": 40.0,
+    "delta_deg": -36.0
+  },
+  "linear_rc": {
+    "b_gain_Nspm": 2900.0,
+    "k_gain_Npm": -2800.0
+  },
+  "ofd": {
+    "zero_tide_Nspm": 4400.0,
+    "other_tides_Nspm": 3800.0
+  },
+  "gs_maxp": {
+    "r_lo_m": 0.16,
+    "r_hi_m": 0.42,
+    "rho_lo": 0.15,
+    "rho_hi": 0.42,
+    "r_gate_m": 0.22,
+    "max_delta_deg": 65.0,
+    "amp_base_A": 42.807504685094116,
+    "delta_base_deg": -39.68164067649334,
+    "d_amp_r_A": 7.362692813652914,
+    "d_delta_r_deg": 4.9609604597466905,
+    "d_amp_rho_A": -1.5227592968590662,
+    "d_delta_rho_deg": -8.010141413528858,
+    "d_amp_e2_A": -10.0,
+    "d_delta_e2_deg": 10.0,
+    "stat_tau_s": 1.0
+  },
+  "gs_mlpc_same_obj": {
+    "r_lo_m": 0.16,
+    "r_hi_m": 0.42,
+    "rho_lo": 0.15,
+    "rho_hi": 0.42,
+    "r_gate_m": 0.22,
+    "max_delta_deg": 65.0,
+    "amp_base_A": 42.807504685094116,
+    "delta_base_deg": -39.68164067649334,
+    "d_amp_r_A": 7.362692813652914,
+    "d_delta_r_deg": 9.442719099991582,
+    "d_amp_rho_A": 0.0,
+    "d_delta_rho_deg": 0.0,
+    "d_amp_e2_A": -10.0,
+    "d_delta_e2_deg": 10.0,
+    "stat_tau_s": 1.0
+  }
+}

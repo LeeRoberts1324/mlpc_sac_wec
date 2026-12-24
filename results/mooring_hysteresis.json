@@ -1,0 +1,31 @@
+{
+  "Vertical limit": {
+    "peak_signed_vertical_kN": 32.967,
+    "min_signed_vertical_kN": 1.954,
+    "cycle_hysteresis_J": 0.0
+  },
+  "Seabed supported": {
+    "peak_signed_vertical_kN": 32.967,
+    "min_signed_vertical_kN": 1.947,
+    "cycle_hysteresis_J": 0.0
+  },
+  "Axial 6 segments": {
+    "peak_signed_vertical_kN": 32.913,
+    "min_signed_vertical_kN": 0.809,
+    "cycle_hysteresis_J": 143.57
+  },
+  "Planar 12 m": {
+    "peak_signed_vertical_kN": 32.981,
+    "min_signed_vertical_kN": -0.115,
+    "cycle_hysteresis_J": 2185.03,
+    "max_bed_nodes": 0,
+    "bed_contact_pct": 0.0
+  },
+  "Planar 2 m": {
+    "peak_signed_vertical_kN": 32.691,
+    "min_signed_vertical_kN": -0.115,
+    "cycle_hysteresis_J": 1389.18,
+    "max_bed_nodes": 1,
+    "bed_contact_pct": 21.06
+  }
+}

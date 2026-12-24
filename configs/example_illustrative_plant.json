@@ -1,0 +1,45 @@
+{
+  "_notice": "Generic illustrative SI values only. These are not the authors' identified WEC apparatus. Use --plant-config to supply your own JSON, optionally using published Table 1 values where applicable.",
+  "hydrodynamics": {
+    "m_outer": 500,
+    "m_inner": 2000,
+    "A_oo": 100,
+    "A_ii": 1500,
+    "A_oi": -50,
+    "K_hs_outer": 12000,
+    "K_hs_inner": 6000,
+    "D_oo": 500,
+    "D_ii": 2000,
+    "D_oi": 400
+  },
+  "mooring": {
+    "n_lines": 4,
+    "k_per_line": 8000,
+    "weight_per_line": 10,
+    "L0": 40,
+    "D0": 40.5
+  },
+  "drive": {
+    "J_eq": 0.01,
+    "b_r": 0.0001,
+    "mls_lead": 0.03,
+    "F_pk": 3000,
+    "gear_ratio": 2.0,
+    "pole_pairs": 4,
+    "k_t": 0.1,
+    "R_s": 0.02,
+    "L_s": 0.0001,
+    "r_on": 0.01,
+    "V_bat": 48.0,
+    "R_bat": 0.02,
+    "C_dc": 0.02,
+    "i_peak": 120,
+    "id_floor": -100,
+    "iq_slew": 4000,
+    "m_red": 400,
+    "hard_lower": -0.5,
+    "hard_upper": 0.9,
+    "voltage_margin": 0.9,
+    "bus_floor": 10.0
+  }
+}

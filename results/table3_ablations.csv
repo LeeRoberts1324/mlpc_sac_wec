@@ -1,0 +1,9 @@
+controller,safety_layer_on,net_zero_tide_W,net_low_tide_W,mean_net_W,mean_out_W,override_pct,slips
+MLPC-SAC,True,357.57,289.08,340.43,7.29,0.445,0
+MLPC-SAC,False,357.61,289.16,340.37,7.27,0.000,0
+GS-MaxP,True,337.33,307.83,334.89,13.48,1.163,0
+MLP-SAC,True,203.24,210.67,211.15,21.71,0.698,0
+Fixed MLPC,True,292.60,270.45,291.10,4.28,1.088,0
+Ungated MLPC,True,248.30,219.82,245.30,11.16,1.382,238
+Constrained DC-SAC,True,330.26,279.91,317.32,5.58,0.309,0
+Fixed-frequency SAC,True,39.63,45.48,48.19,180.55,8.243,1549

@@ -1,0 +1,73 @@
+{
+  "cpu": "AMD Ryzen 9 9950X3D2",
+  "gpu": "RTX 4060 Ti",
+  "context": "Single-thread desktop CPU, eager PyTorch reference. No embedded WCET claim.",
+  "training_minutes": [
+    {
+      "controller": "MLPC-SAC",
+      "device": "GPU",
+      "n_runs": 5,
+      "mean": 60.1,
+      "sd": 1.4
+    },
+    {
+      "controller": "MLPC-SAC",
+      "device": "CPU",
+      "n_runs": 10,
+      "mean": 337.9,
+      "sd": 2.1
+    },
+    {
+      "controller": "DC-SAC",
+      "device": "GPU",
+      "n_runs": 15,
+      "mean": 75.1,
+      "sd": 3.6
+    }
+  ],
+  "actor": {
+    "full_window_MAC": 5010000,
+    "float32_KiB": 284,
+    "stateful_step_MAC": 71800,
+    "stateful_step_MFLOP": 0.144,
+    "recurrence": "Phase-staggered states for 20/50 ms clocks"
+  },
+  "latency_ms": {
+    "MLPC-SAC": {
+      "mean": 2.4,
+      "p99": 3.87,
+      "period_ms": 20
+    },
+    "DC-SAC": {
+      "mean": 2.4,
+      "p99": 3.63,
+      "period_ms": 20
+    },
+    "IMM-MPC": {
+      "mean": 0.31,
+      "p99": 1.18,
+      "period_ms": 20
+    },
+    "GS-MLPC": {
+      "mean": 0.013,
+      "p99": 0.033,
+      "period_ms": 20
+    },
+    "Linear RC": {
+      "mean": 0.01,
+      "p99": 0.021,
+      "period_ms": 10
+    },
+    "Safety including direct pass": {
+      "mean": [
+        0.016,
+        0.018
+      ],
+      "p99": [
+        0.05,
+        0.07
+      ],
+      "period_ms": 10
+    }
+  }
+}

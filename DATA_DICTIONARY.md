@@ -38,7 +38,7 @@ All tabular records in `results/` are encoded as UTF-8 CSV files with header row
 | `gru_probe_summary.json` | Pooled classification and continuous span regression metrics with fold dispersion, reporting `rmse_m` in meters. |
 | `baseline_tuning.csv` | Search budgets, validation selection rules, and chosen settings across all benchmark controllers. |
 | `backflow_threshold.csv` | Backflow penalty sweep for DC-SAC and current weight sweep for IMM-MPC alongside MLPC-SAC reference points. |
-| `runtime_summary.json` | Archived training wall clock times, operation counts, model weight sizes, and desktop CPU single thread inference latencies. |
+| `runtime_summary.json` | Archived training wall clock times, operation counts, model weight sizes, and mobile CPU single thread inference latencies. |
 
 ## Controller Observation and Plant Interface
 

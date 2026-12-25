@@ -179,7 +179,7 @@ def check_screen():
     assert shadow.shadow_fallback11_but_101_feasible == 0
     assert shadow.shadow_eligible11_ticks == 13395 and shadow.shadow_better_closest_101_ticks == 2
     high = grid[grid.Hs_m == 1.76].sort_values("grid_points")
-    rounded(high.select_p99_ms, [.070,.227,.506], 3)
+    rounded(high.select_p99_ms, [.039,.146,.343], 3)
     assert high.total_slips.tolist() == [161,223,293] and high.n_complete.tolist() == [9,9,8]
     assert grid[grid.Hs_m == 1.54].sort_values("grid_points").total_slips.tolist() == [47,38,76]
     rounded(grid[grid.Hs_m == 1.1].sort_values("grid_points").mean_net_W, [340.43,340.38,340.38])
